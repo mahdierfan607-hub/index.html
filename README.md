@@ -8,7 +8,7 @@
 بازی با **GitHub Pages** روی وب منتشر می‌شود:
 
 ```
-https://USERNAME.github.io/REPO-NAME/
+[https://USERNAME.github.io/REPO-NAME/]https://mahdierfan607-hub.github.io/index.html/
 ```
 
 (به‌جای `USERNAME` نام کاربری و به‌جای `REPO-NAME` نام این مخزن را بگذارید.)
